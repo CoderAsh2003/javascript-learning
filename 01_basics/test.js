@@ -1,0 +1,1 @@
+console.log("Hey Ashton, welcome to your first js lecture!")
