@@ -47,3 +47,4 @@ console.log(typeof myFunction) // Function object
 //Essentially non-primitive data types can be stored as a reference to a memory location(address)
 
 //Non-primitives can also stores multiple items, objects etc and is slower comparitively.
+
